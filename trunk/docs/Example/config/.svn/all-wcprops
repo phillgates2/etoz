@@ -1,0 +1,35 @@
+K 25
+svn:wc:ra_dav:version-url
+V 57
+/OZClan/ETPub100/svn/!svn/ver/1/trunk/docs/Example/config
+END
+default.cfg
+K 25
+svn:wc:ra_dav:version-url
+V 69
+/OZClan/ETPub100/svn/!svn/ver/1/trunk/docs/Example/config/default.cfg
+END
+server.cfg
+K 25
+svn:wc:ra_dav:version-url
+V 68
+/OZClan/ETPub100/svn/!svn/ver/1/trunk/docs/Example/config/server.cfg
+END
+shrubbot.cfg
+K 25
+svn:wc:ra_dav:version-url
+V 70
+/OZClan/ETPub100/svn/!svn/ver/1/trunk/docs/Example/config/shrubbot.cfg
+END
+mapvotecycle.cfg
+K 25
+svn:wc:ra_dav:version-url
+V 74
+/OZClan/ETPub100/svn/!svn/ver/1/trunk/docs/Example/config/mapvotecycle.cfg
+END
+settings.cfg
+K 25
+svn:wc:ra_dav:version-url
+V 70
+/OZClan/ETPub100/svn/!svn/ver/1/trunk/docs/Example/config/settings.cfg
+END

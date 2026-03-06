@@ -1,0 +1,173 @@
+K 25
+svn:wc:ra_dav:version-url
+V 61
+/OZClan/ETPub100/svn/!svn/ver/108/trunk/src/curl-7.26.0/tests
+END
+testcurl.pl
+K 25
+svn:wc:ra_dav:version-url
+V 73
+/OZClan/ETPub100/svn/!svn/ver/108/trunk/src/curl-7.26.0/tests/testcurl.pl
+END
+httpserver.pl
+K 25
+svn:wc:ra_dav:version-url
+V 75
+/OZClan/ETPub100/svn/!svn/ver/108/trunk/src/curl-7.26.0/tests/httpserver.pl
+END
+valgrind.pm
+K 25
+svn:wc:ra_dav:version-url
+V 73
+/OZClan/ETPub100/svn/!svn/ver/108/trunk/src/curl-7.26.0/tests/valgrind.pm
+END
+getpart.pm
+K 25
+svn:wc:ra_dav:version-url
+V 72
+/OZClan/ETPub100/svn/!svn/ver/108/trunk/src/curl-7.26.0/tests/getpart.pm
+END
+sshhelp.pm
+K 25
+svn:wc:ra_dav:version-url
+V 72
+/OZClan/ETPub100/svn/!svn/ver/108/trunk/src/curl-7.26.0/tests/sshhelp.pm
+END
+Makefile.in
+K 25
+svn:wc:ra_dav:version-url
+V 73
+/OZClan/ETPub100/svn/!svn/ver/108/trunk/src/curl-7.26.0/tests/Makefile.in
+END
+runtests.1
+K 25
+svn:wc:ra_dav:version-url
+V 72
+/OZClan/ETPub100/svn/!svn/ver/108/trunk/src/curl-7.26.0/tests/runtests.1
+END
+directories.pm
+K 25
+svn:wc:ra_dav:version-url
+V 76
+/OZClan/ETPub100/svn/!svn/ver/108/trunk/src/curl-7.26.0/tests/directories.pm
+END
+secureserver.pl
+K 25
+svn:wc:ra_dav:version-url
+V 77
+/OZClan/ETPub100/svn/!svn/ver/108/trunk/src/curl-7.26.0/tests/secureserver.pl
+END
+FILEFORMAT
+K 25
+svn:wc:ra_dav:version-url
+V 72
+/OZClan/ETPub100/svn/!svn/ver/108/trunk/src/curl-7.26.0/tests/FILEFORMAT
+END
+rtspserver.pl
+K 25
+svn:wc:ra_dav:version-url
+V 75
+/OZClan/ETPub100/svn/!svn/ver/108/trunk/src/curl-7.26.0/tests/rtspserver.pl
+END
+ftpserver.pl
+K 25
+svn:wc:ra_dav:version-url
+V 74
+/OZClan/ETPub100/svn/!svn/ver/108/trunk/src/curl-7.26.0/tests/ftpserver.pl
+END
+serverhelp.pm
+K 25
+svn:wc:ra_dav:version-url
+V 75
+/OZClan/ETPub100/svn/!svn/ver/108/trunk/src/curl-7.26.0/tests/serverhelp.pm
+END
+runtests.html
+K 25
+svn:wc:ra_dav:version-url
+V 75
+/OZClan/ETPub100/svn/!svn/ver/108/trunk/src/curl-7.26.0/tests/runtests.html
+END
+README
+K 25
+svn:wc:ra_dav:version-url
+V 68
+/OZClan/ETPub100/svn/!svn/ver/108/trunk/src/curl-7.26.0/tests/README
+END
+sshserver.pl
+K 25
+svn:wc:ra_dav:version-url
+V 74
+/OZClan/ETPub100/svn/!svn/ver/108/trunk/src/curl-7.26.0/tests/sshserver.pl
+END
+runtests.pdf
+K 25
+svn:wc:ra_dav:version-url
+V 74
+/OZClan/ETPub100/svn/!svn/ver/108/trunk/src/curl-7.26.0/tests/runtests.pdf
+END
+symbol-scan.pl
+K 25
+svn:wc:ra_dav:version-url
+V 76
+/OZClan/ETPub100/svn/!svn/ver/108/trunk/src/curl-7.26.0/tests/symbol-scan.pl
+END
+runtests.pl
+K 25
+svn:wc:ra_dav:version-url
+V 73
+/OZClan/ETPub100/svn/!svn/ver/108/trunk/src/curl-7.26.0/tests/runtests.pl
+END
+testcurl.1
+K 25
+svn:wc:ra_dav:version-url
+V 72
+/OZClan/ETPub100/svn/!svn/ver/108/trunk/src/curl-7.26.0/tests/testcurl.1
+END
+ftp.pm
+K 25
+svn:wc:ra_dav:version-url
+V 68
+/OZClan/ETPub100/svn/!svn/ver/108/trunk/src/curl-7.26.0/tests/ftp.pm
+END
+stunnel.pem
+K 25
+svn:wc:ra_dav:version-url
+V 73
+/OZClan/ETPub100/svn/!svn/ver/108/trunk/src/curl-7.26.0/tests/stunnel.pem
+END
+testcurl.html
+K 25
+svn:wc:ra_dav:version-url
+V 75
+/OZClan/ETPub100/svn/!svn/ver/108/trunk/src/curl-7.26.0/tests/testcurl.html
+END
+Makefile.am
+K 25
+svn:wc:ra_dav:version-url
+V 73
+/OZClan/ETPub100/svn/!svn/ver/108/trunk/src/curl-7.26.0/tests/Makefile.am
+END
+memanalyze.pl
+K 25
+svn:wc:ra_dav:version-url
+V 75
+/OZClan/ETPub100/svn/!svn/ver/108/trunk/src/curl-7.26.0/tests/memanalyze.pl
+END
+CMakeLists.txt
+K 25
+svn:wc:ra_dav:version-url
+V 76
+/OZClan/ETPub100/svn/!svn/ver/108/trunk/src/curl-7.26.0/tests/CMakeLists.txt
+END
+testcurl.pdf
+K 25
+svn:wc:ra_dav:version-url
+V 74
+/OZClan/ETPub100/svn/!svn/ver/108/trunk/src/curl-7.26.0/tests/testcurl.pdf
+END
+tftpserver.pl
+K 25
+svn:wc:ra_dav:version-url
+V 75
+/OZClan/ETPub100/svn/!svn/ver/108/trunk/src/curl-7.26.0/tests/tftpserver.pl
+END

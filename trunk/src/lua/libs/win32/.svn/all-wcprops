@@ -1,0 +1,17 @@
+K 25
+svn:wc:ra_dav:version-url
+V 56
+/OZClan/ETPub100/svn/!svn/ver/1/trunk/src/lua/libs/win32
+END
+lua5.1.dll
+K 25
+svn:wc:ra_dav:version-url
+V 67
+/OZClan/ETPub100/svn/!svn/ver/1/trunk/src/lua/libs/win32/lua5.1.dll
+END
+lua5.1.lib
+K 25
+svn:wc:ra_dav:version-url
+V 67
+/OZClan/ETPub100/svn/!svn/ver/1/trunk/src/lua/libs/win32/lua5.1.lib
+END

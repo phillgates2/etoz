@@ -1,0 +1,17 @@
+K 25
+svn:wc:ra_dav:version-url
+V 75
+/OZClan/ETPub100/svn/!svn/ver/1/trunk/src/lua-libraries/LuaSQL/win32/luasql
+END
+mysql.dll
+K 25
+svn:wc:ra_dav:version-url
+V 85
+/OZClan/ETPub100/svn/!svn/ver/1/trunk/src/lua-libraries/LuaSQL/win32/luasql/mysql.dll
+END
+sqlite3.dll
+K 25
+svn:wc:ra_dav:version-url
+V 87
+/OZClan/ETPub100/svn/!svn/ver/1/trunk/src/lua-libraries/LuaSQL/win32/luasql/sqlite3.dll
+END

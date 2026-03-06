@@ -1,0 +1,587 @@
+K 25
+svn:wc:ra_dav:version-url
+V 59
+/OZClan/ETPub100/svn/!svn/ver/109/trunk/src/curl-7.26.0/src
+END
+tool_xattr.c
+K 25
+svn:wc:ra_dav:version-url
+V 72
+/OZClan/ETPub100/svn/!svn/ver/108/trunk/src/curl-7.26.0/src/tool_xattr.c
+END
+vc6curlsrc.dsp
+K 25
+svn:wc:ra_dav:version-url
+V 74
+/OZClan/ETPub100/svn/!svn/ver/108/trunk/src/curl-7.26.0/src/vc6curlsrc.dsp
+END
+hugehelp.c
+K 25
+svn:wc:ra_dav:version-url
+V 70
+/OZClan/ETPub100/svn/!svn/ver/108/trunk/src/curl-7.26.0/src/hugehelp.c
+END
+Makefile.in
+K 25
+svn:wc:ra_dav:version-url
+V 71
+/OZClan/ETPub100/svn/!svn/ver/108/trunk/src/curl-7.26.0/src/Makefile.in
+END
+tool_paramhlp.c
+K 25
+svn:wc:ra_dav:version-url
+V 75
+/OZClan/ETPub100/svn/!svn/ver/108/trunk/src/curl-7.26.0/src/tool_paramhlp.c
+END
+tool_getparam.h
+K 25
+svn:wc:ra_dav:version-url
+V 75
+/OZClan/ETPub100/svn/!svn/ver/108/trunk/src/curl-7.26.0/src/tool_getparam.h
+END
+tool_xattr.h
+K 25
+svn:wc:ra_dav:version-url
+V 72
+/OZClan/ETPub100/svn/!svn/ver/108/trunk/src/curl-7.26.0/src/tool_xattr.h
+END
+hugehelp.h
+K 25
+svn:wc:ra_dav:version-url
+V 70
+/OZClan/ETPub100/svn/!svn/ver/108/trunk/src/curl-7.26.0/src/hugehelp.h
+END
+tool_paramhlp.h
+K 25
+svn:wc:ra_dav:version-url
+V 75
+/OZClan/ETPub100/svn/!svn/ver/108/trunk/src/curl-7.26.0/src/tool_paramhlp.h
+END
+vc6curlsrc.dsw
+K 25
+svn:wc:ra_dav:version-url
+V 74
+/OZClan/ETPub100/svn/!svn/ver/108/trunk/src/curl-7.26.0/src/vc6curlsrc.dsw
+END
+tool_binmode.c
+K 25
+svn:wc:ra_dav:version-url
+V 74
+/OZClan/ETPub100/svn/!svn/ver/108/trunk/src/curl-7.26.0/src/tool_binmode.c
+END
+tool_convert.c
+K 25
+svn:wc:ra_dav:version-url
+V 74
+/OZClan/ETPub100/svn/!svn/ver/108/trunk/src/curl-7.26.0/src/tool_convert.c
+END
+tool_cb_wrt.c
+K 25
+svn:wc:ra_dav:version-url
+V 73
+/OZClan/ETPub100/svn/!svn/ver/108/trunk/src/curl-7.26.0/src/tool_cb_wrt.c
+END
+tool_panykey.c
+K 25
+svn:wc:ra_dav:version-url
+V 74
+/OZClan/ETPub100/svn/!svn/ver/108/trunk/src/curl-7.26.0/src/tool_panykey.c
+END
+tool_binmode.h
+K 25
+svn:wc:ra_dav:version-url
+V 74
+/OZClan/ETPub100/svn/!svn/ver/108/trunk/src/curl-7.26.0/src/tool_binmode.h
+END
+tool_bname.c
+K 25
+svn:wc:ra_dav:version-url
+V 72
+/OZClan/ETPub100/svn/!svn/ver/108/trunk/src/curl-7.26.0/src/tool_bname.c
+END
+tool_cfgable.c
+K 25
+svn:wc:ra_dav:version-url
+V 74
+/OZClan/ETPub100/svn/!svn/ver/108/trunk/src/curl-7.26.0/src/tool_cfgable.c
+END
+tool_convert.h
+K 25
+svn:wc:ra_dav:version-url
+V 74
+/OZClan/ETPub100/svn/!svn/ver/108/trunk/src/curl-7.26.0/src/tool_convert.h
+END
+tool_cb_wrt.h
+K 25
+svn:wc:ra_dav:version-url
+V 73
+/OZClan/ETPub100/svn/!svn/ver/108/trunk/src/curl-7.26.0/src/tool_cb_wrt.h
+END
+tool_panykey.h
+K 25
+svn:wc:ra_dav:version-url
+V 74
+/OZClan/ETPub100/svn/!svn/ver/108/trunk/src/curl-7.26.0/src/tool_panykey.h
+END
+tool_bname.h
+K 25
+svn:wc:ra_dav:version-url
+V 72
+/OZClan/ETPub100/svn/!svn/ver/108/trunk/src/curl-7.26.0/src/tool_bname.h
+END
+tool_cfgable.h
+K 25
+svn:wc:ra_dav:version-url
+V 74
+/OZClan/ETPub100/svn/!svn/ver/108/trunk/src/curl-7.26.0/src/tool_cfgable.h
+END
+tool_operate.c
+K 25
+svn:wc:ra_dav:version-url
+V 74
+/OZClan/ETPub100/svn/!svn/ver/108/trunk/src/curl-7.26.0/src/tool_operate.c
+END
+tool_cb_dbg.c
+K 25
+svn:wc:ra_dav:version-url
+V 73
+/OZClan/ETPub100/svn/!svn/ver/108/trunk/src/curl-7.26.0/src/tool_cb_dbg.c
+END
+tool_writeenv.c
+K 25
+svn:wc:ra_dav:version-url
+V 75
+/OZClan/ETPub100/svn/!svn/ver/108/trunk/src/curl-7.26.0/src/tool_writeenv.c
+END
+tool_operate.h
+K 25
+svn:wc:ra_dav:version-url
+V 74
+/OZClan/ETPub100/svn/!svn/ver/108/trunk/src/curl-7.26.0/src/tool_operate.h
+END
+tool_cb_dbg.h
+K 25
+svn:wc:ra_dav:version-url
+V 73
+/OZClan/ETPub100/svn/!svn/ver/108/trunk/src/curl-7.26.0/src/tool_cb_dbg.h
+END
+tool_setup.h
+K 25
+svn:wc:ra_dav:version-url
+V 72
+/OZClan/ETPub100/svn/!svn/ver/108/trunk/src/curl-7.26.0/src/tool_setup.h
+END
+tool_getpass.c
+K 25
+svn:wc:ra_dav:version-url
+V 74
+/OZClan/ETPub100/svn/!svn/ver/108/trunk/src/curl-7.26.0/src/tool_getpass.c
+END
+tool_urlglob.c
+K 25
+svn:wc:ra_dav:version-url
+V 74
+/OZClan/ETPub100/svn/!svn/ver/108/trunk/src/curl-7.26.0/src/tool_urlglob.c
+END
+tool_writeenv.h
+K 25
+svn:wc:ra_dav:version-url
+V 75
+/OZClan/ETPub100/svn/!svn/ver/108/trunk/src/curl-7.26.0/src/tool_writeenv.h
+END
+tool_easysrc.c
+K 25
+svn:wc:ra_dav:version-url
+V 74
+/OZClan/ETPub100/svn/!svn/ver/108/trunk/src/curl-7.26.0/src/tool_easysrc.c
+END
+tool_getpass.h
+K 25
+svn:wc:ra_dav:version-url
+V 74
+/OZClan/ETPub100/svn/!svn/ver/108/trunk/src/curl-7.26.0/src/tool_getpass.h
+END
+tool_urlglob.h
+K 25
+svn:wc:ra_dav:version-url
+V 74
+/OZClan/ETPub100/svn/!svn/ver/108/trunk/src/curl-7.26.0/src/tool_urlglob.h
+END
+makefile.amiga
+K 25
+svn:wc:ra_dav:version-url
+V 74
+/OZClan/ETPub100/svn/!svn/ver/108/trunk/src/curl-7.26.0/src/makefile.amiga
+END
+tool_easysrc.h
+K 25
+svn:wc:ra_dav:version-url
+V 74
+/OZClan/ETPub100/svn/!svn/ver/108/trunk/src/curl-7.26.0/src/tool_easysrc.h
+END
+vc6curlsrc.vcproj
+K 25
+svn:wc:ra_dav:version-url
+V 77
+/OZClan/ETPub100/svn/!svn/ver/109/trunk/src/curl-7.26.0/src/vc6curlsrc.vcproj
+END
+tool_cb_hdr.c
+K 25
+svn:wc:ra_dav:version-url
+V 73
+/OZClan/ETPub100/svn/!svn/ver/108/trunk/src/curl-7.26.0/src/tool_cb_hdr.c
+END
+tool_main.c
+K 25
+svn:wc:ra_dav:version-url
+V 71
+/OZClan/ETPub100/svn/!svn/ver/108/trunk/src/curl-7.26.0/src/tool_main.c
+END
+Makefile.b32
+K 25
+svn:wc:ra_dav:version-url
+V 72
+/OZClan/ETPub100/svn/!svn/ver/108/trunk/src/curl-7.26.0/src/Makefile.b32
+END
+tool_cb_hdr.h
+K 25
+svn:wc:ra_dav:version-url
+V 73
+/OZClan/ETPub100/svn/!svn/ver/108/trunk/src/curl-7.26.0/src/tool_cb_hdr.h
+END
+tool_homedir.c
+K 25
+svn:wc:ra_dav:version-url
+V 74
+/OZClan/ETPub100/svn/!svn/ver/108/trunk/src/curl-7.26.0/src/tool_homedir.c
+END
+tool_help.c
+K 25
+svn:wc:ra_dav:version-url
+V 71
+/OZClan/ETPub100/svn/!svn/ver/108/trunk/src/curl-7.26.0/src/tool_help.c
+END
+tool_main.h
+K 25
+svn:wc:ra_dav:version-url
+V 71
+/OZClan/ETPub100/svn/!svn/ver/108/trunk/src/curl-7.26.0/src/tool_main.h
+END
+tool_homedir.h
+K 25
+svn:wc:ra_dav:version-url
+V 74
+/OZClan/ETPub100/svn/!svn/ver/108/trunk/src/curl-7.26.0/src/tool_homedir.h
+END
+tool_cb_prg.c
+K 25
+svn:wc:ra_dav:version-url
+V 73
+/OZClan/ETPub100/svn/!svn/ver/108/trunk/src/curl-7.26.0/src/tool_cb_prg.c
+END
+tool_help.h
+K 25
+svn:wc:ra_dav:version-url
+V 71
+/OZClan/ETPub100/svn/!svn/ver/108/trunk/src/curl-7.26.0/src/tool_help.h
+END
+version.h
+K 25
+svn:wc:ra_dav:version-url
+V 69
+/OZClan/ETPub100/svn/!svn/ver/108/trunk/src/curl-7.26.0/src/version.h
+END
+tool_formparse.c
+K 25
+svn:wc:ra_dav:version-url
+V 76
+/OZClan/ETPub100/svn/!svn/ver/108/trunk/src/curl-7.26.0/src/tool_formparse.c
+END
+tool_cb_prg.h
+K 25
+svn:wc:ra_dav:version-url
+V 73
+/OZClan/ETPub100/svn/!svn/ver/108/trunk/src/curl-7.26.0/src/tool_cb_prg.h
+END
+tool_helpers.c
+K 25
+svn:wc:ra_dav:version-url
+V 74
+/OZClan/ETPub100/svn/!svn/ver/108/trunk/src/curl-7.26.0/src/tool_helpers.c
+END
+tool_formparse.h
+K 25
+svn:wc:ra_dav:version-url
+V 76
+/OZClan/ETPub100/svn/!svn/ver/108/trunk/src/curl-7.26.0/src/tool_formparse.h
+END
+Makefile.netware
+K 25
+svn:wc:ra_dav:version-url
+V 76
+/OZClan/ETPub100/svn/!svn/ver/108/trunk/src/curl-7.26.0/src/Makefile.netware
+END
+tool_helpers.h
+K 25
+svn:wc:ra_dav:version-url
+V 74
+/OZClan/ETPub100/svn/!svn/ver/108/trunk/src/curl-7.26.0/src/tool_helpers.h
+END
+Makefile.inc
+K 25
+svn:wc:ra_dav:version-url
+V 72
+/OZClan/ETPub100/svn/!svn/ver/108/trunk/src/curl-7.26.0/src/Makefile.inc
+END
+tool_msgs.c
+K 25
+svn:wc:ra_dav:version-url
+V 71
+/OZClan/ETPub100/svn/!svn/ver/108/trunk/src/curl-7.26.0/src/tool_msgs.c
+END
+tool_cb_rea.c
+K 25
+svn:wc:ra_dav:version-url
+V 73
+/OZClan/ETPub100/svn/!svn/ver/108/trunk/src/curl-7.26.0/src/tool_cb_rea.c
+END
+mkhelp.pl
+K 25
+svn:wc:ra_dav:version-url
+V 69
+/OZClan/ETPub100/svn/!svn/ver/108/trunk/src/curl-7.26.0/src/mkhelp.pl
+END
+tool_util.c
+K 25
+svn:wc:ra_dav:version-url
+V 71
+/OZClan/ETPub100/svn/!svn/ver/108/trunk/src/curl-7.26.0/src/tool_util.c
+END
+tool_msgs.h
+K 25
+svn:wc:ra_dav:version-url
+V 71
+/OZClan/ETPub100/svn/!svn/ver/108/trunk/src/curl-7.26.0/src/tool_msgs.h
+END
+tool_setopt.c
+K 25
+svn:wc:ra_dav:version-url
+V 73
+/OZClan/ETPub100/svn/!svn/ver/108/trunk/src/curl-7.26.0/src/tool_setopt.c
+END
+tool_cb_rea.h
+K 25
+svn:wc:ra_dav:version-url
+V 73
+/OZClan/ETPub100/svn/!svn/ver/108/trunk/src/curl-7.26.0/src/tool_cb_rea.h
+END
+tool_cb_see.c
+K 25
+svn:wc:ra_dav:version-url
+V 73
+/OZClan/ETPub100/svn/!svn/ver/108/trunk/src/curl-7.26.0/src/tool_cb_see.c
+END
+tool_libinfo.c
+K 25
+svn:wc:ra_dav:version-url
+V 74
+/OZClan/ETPub100/svn/!svn/ver/108/trunk/src/curl-7.26.0/src/tool_libinfo.c
+END
+tool_sdecls.h
+K 25
+svn:wc:ra_dav:version-url
+V 73
+/OZClan/ETPub100/svn/!svn/ver/108/trunk/src/curl-7.26.0/src/tool_sdecls.h
+END
+tool_util.h
+K 25
+svn:wc:ra_dav:version-url
+V 71
+/OZClan/ETPub100/svn/!svn/ver/108/trunk/src/curl-7.26.0/src/tool_util.h
+END
+tool_writeout.c
+K 25
+svn:wc:ra_dav:version-url
+V 75
+/OZClan/ETPub100/svn/!svn/ver/108/trunk/src/curl-7.26.0/src/tool_writeout.c
+END
+tool_setopt.h
+K 25
+svn:wc:ra_dav:version-url
+V 73
+/OZClan/ETPub100/svn/!svn/ver/108/trunk/src/curl-7.26.0/src/tool_setopt.h
+END
+tool_cb_see.h
+K 25
+svn:wc:ra_dav:version-url
+V 73
+/OZClan/ETPub100/svn/!svn/ver/108/trunk/src/curl-7.26.0/src/tool_cb_see.h
+END
+tool_libinfo.h
+K 25
+svn:wc:ra_dav:version-url
+V 74
+/OZClan/ETPub100/svn/!svn/ver/108/trunk/src/curl-7.26.0/src/tool_libinfo.h
+END
+tool_writeout.h
+K 25
+svn:wc:ra_dav:version-url
+V 75
+/OZClan/ETPub100/svn/!svn/ver/108/trunk/src/curl-7.26.0/src/tool_writeout.h
+END
+curl.rc
+K 25
+svn:wc:ra_dav:version-url
+V 67
+/OZClan/ETPub100/svn/!svn/ver/108/trunk/src/curl-7.26.0/src/curl.rc
+END
+tool_version.h
+K 25
+svn:wc:ra_dav:version-url
+V 74
+/OZClan/ETPub100/svn/!svn/ver/108/trunk/src/curl-7.26.0/src/tool_version.h
+END
+CMakeLists.txt
+K 25
+svn:wc:ra_dav:version-url
+V 74
+/OZClan/ETPub100/svn/!svn/ver/108/trunk/src/curl-7.26.0/src/CMakeLists.txt
+END
+tool_doswin.c
+K 25
+svn:wc:ra_dav:version-url
+V 73
+/OZClan/ETPub100/svn/!svn/ver/108/trunk/src/curl-7.26.0/src/tool_doswin.c
+END
+tool_dirhie.c
+K 25
+svn:wc:ra_dav:version-url
+V 73
+/OZClan/ETPub100/svn/!svn/ver/108/trunk/src/curl-7.26.0/src/tool_dirhie.c
+END
+tool_vms.c
+K 25
+svn:wc:ra_dav:version-url
+V 70
+/OZClan/ETPub100/svn/!svn/ver/108/trunk/src/curl-7.26.0/src/tool_vms.c
+END
+Makefile.vc10
+K 25
+svn:wc:ra_dav:version-url
+V 73
+/OZClan/ETPub100/svn/!svn/ver/108/trunk/src/curl-7.26.0/src/Makefile.vc10
+END
+tool_doswin.h
+K 25
+svn:wc:ra_dav:version-url
+V 73
+/OZClan/ETPub100/svn/!svn/ver/108/trunk/src/curl-7.26.0/src/tool_doswin.h
+END
+tool_sleep.c
+K 25
+svn:wc:ra_dav:version-url
+V 72
+/OZClan/ETPub100/svn/!svn/ver/108/trunk/src/curl-7.26.0/src/tool_sleep.c
+END
+tool_dirhie.h
+K 25
+svn:wc:ra_dav:version-url
+V 73
+/OZClan/ETPub100/svn/!svn/ver/108/trunk/src/curl-7.26.0/src/tool_dirhie.h
+END
+tool_operhlp.c
+K 25
+svn:wc:ra_dav:version-url
+V 74
+/OZClan/ETPub100/svn/!svn/ver/108/trunk/src/curl-7.26.0/src/tool_operhlp.c
+END
+tool_vms.h
+K 25
+svn:wc:ra_dav:version-url
+V 70
+/OZClan/ETPub100/svn/!svn/ver/108/trunk/src/curl-7.26.0/src/tool_vms.h
+END
+tool_sleep.h
+K 25
+svn:wc:ra_dav:version-url
+V 72
+/OZClan/ETPub100/svn/!svn/ver/108/trunk/src/curl-7.26.0/src/tool_sleep.h
+END
+tool_operhlp.h
+K 25
+svn:wc:ra_dav:version-url
+V 74
+/OZClan/ETPub100/svn/!svn/ver/108/trunk/src/curl-7.26.0/src/tool_operhlp.h
+END
+tool_mfiles.c
+K 25
+svn:wc:ra_dav:version-url
+V 73
+/OZClan/ETPub100/svn/!svn/ver/108/trunk/src/curl-7.26.0/src/tool_mfiles.c
+END
+tool_mfiles.h
+K 25
+svn:wc:ra_dav:version-url
+V 73
+/OZClan/ETPub100/svn/!svn/ver/108/trunk/src/curl-7.26.0/src/tool_mfiles.h
+END
+Makefile.Watcom
+K 25
+svn:wc:ra_dav:version-url
+V 75
+/OZClan/ETPub100/svn/!svn/ver/108/trunk/src/curl-7.26.0/src/Makefile.Watcom
+END
+tool_parsecfg.c
+K 25
+svn:wc:ra_dav:version-url
+V 75
+/OZClan/ETPub100/svn/!svn/ver/108/trunk/src/curl-7.26.0/src/tool_parsecfg.c
+END
+Makefile.am
+K 25
+svn:wc:ra_dav:version-url
+V 71
+/OZClan/ETPub100/svn/!svn/ver/108/trunk/src/curl-7.26.0/src/Makefile.am
+END
+makefile.dj
+K 25
+svn:wc:ra_dav:version-url
+V 71
+/OZClan/ETPub100/svn/!svn/ver/108/trunk/src/curl-7.26.0/src/makefile.dj
+END
+Makefile.vc6
+K 25
+svn:wc:ra_dav:version-url
+V 72
+/OZClan/ETPub100/svn/!svn/ver/108/trunk/src/curl-7.26.0/src/Makefile.vc6
+END
+Makefile.vc8
+K 25
+svn:wc:ra_dav:version-url
+V 72
+/OZClan/ETPub100/svn/!svn/ver/108/trunk/src/curl-7.26.0/src/Makefile.vc8
+END
+Makefile.vc9
+K 25
+svn:wc:ra_dav:version-url
+V 72
+/OZClan/ETPub100/svn/!svn/ver/108/trunk/src/curl-7.26.0/src/Makefile.vc9
+END
+Makefile.m32
+K 25
+svn:wc:ra_dav:version-url
+V 72
+/OZClan/ETPub100/svn/!svn/ver/108/trunk/src/curl-7.26.0/src/Makefile.m32
+END
+tool_parsecfg.h
+K 25
+svn:wc:ra_dav:version-url
+V 75
+/OZClan/ETPub100/svn/!svn/ver/108/trunk/src/curl-7.26.0/src/tool_parsecfg.h
+END
+tool_getparam.c
+K 25
+svn:wc:ra_dav:version-url
+V 75
+/OZClan/ETPub100/svn/!svn/ver/108/trunk/src/curl-7.26.0/src/tool_getparam.c
+END

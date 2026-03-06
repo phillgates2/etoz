@@ -1,0 +1,77 @@
+K 25
+svn:wc:ra_dav:version-url
+V 70
+/OZClan/ETPub100/svn/!svn/ver/108/trunk/src/curl-7.26.0/packages/OS400
+END
+README.OS400
+K 25
+svn:wc:ra_dav:version-url
+V 83
+/OZClan/ETPub100/svn/!svn/ver/108/trunk/src/curl-7.26.0/packages/OS400/README.OS400
+END
+ccsidcurl.h
+K 25
+svn:wc:ra_dav:version-url
+V 82
+/OZClan/ETPub100/svn/!svn/ver/108/trunk/src/curl-7.26.0/packages/OS400/ccsidcurl.h
+END
+initscript.sh
+K 25
+svn:wc:ra_dav:version-url
+V 84
+/OZClan/ETPub100/svn/!svn/ver/108/trunk/src/curl-7.26.0/packages/OS400/initscript.sh
+END
+curl.inc.in
+K 25
+svn:wc:ra_dav:version-url
+V 82
+/OZClan/ETPub100/svn/!svn/ver/108/trunk/src/curl-7.26.0/packages/OS400/curl.inc.in
+END
+os400sys.c
+K 25
+svn:wc:ra_dav:version-url
+V 81
+/OZClan/ETPub100/svn/!svn/ver/108/trunk/src/curl-7.26.0/packages/OS400/os400sys.c
+END
+make-tests.sh
+K 25
+svn:wc:ra_dav:version-url
+V 84
+/OZClan/ETPub100/svn/!svn/ver/108/trunk/src/curl-7.26.0/packages/OS400/make-tests.sh
+END
+makefile.sh
+K 25
+svn:wc:ra_dav:version-url
+V 82
+/OZClan/ETPub100/svn/!svn/ver/108/trunk/src/curl-7.26.0/packages/OS400/makefile.sh
+END
+make-include.sh
+K 25
+svn:wc:ra_dav:version-url
+V 86
+/OZClan/ETPub100/svn/!svn/ver/108/trunk/src/curl-7.26.0/packages/OS400/make-include.sh
+END
+make-lib.sh
+K 25
+svn:wc:ra_dav:version-url
+V 82
+/OZClan/ETPub100/svn/!svn/ver/108/trunk/src/curl-7.26.0/packages/OS400/make-lib.sh
+END
+os400sys.h
+K 25
+svn:wc:ra_dav:version-url
+V 81
+/OZClan/ETPub100/svn/!svn/ver/108/trunk/src/curl-7.26.0/packages/OS400/os400sys.h
+END
+make-src.sh
+K 25
+svn:wc:ra_dav:version-url
+V 82
+/OZClan/ETPub100/svn/!svn/ver/108/trunk/src/curl-7.26.0/packages/OS400/make-src.sh
+END
+ccsidcurl.c
+K 25
+svn:wc:ra_dav:version-url
+V 82
+/OZClan/ETPub100/svn/!svn/ver/108/trunk/src/curl-7.26.0/packages/OS400/ccsidcurl.c
+END

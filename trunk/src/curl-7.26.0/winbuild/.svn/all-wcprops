@@ -1,0 +1,29 @@
+K 25
+svn:wc:ra_dav:version-url
+V 64
+/OZClan/ETPub100/svn/!svn/ver/108/trunk/src/curl-7.26.0/winbuild
+END
+Makefile.vc
+K 25
+svn:wc:ra_dav:version-url
+V 76
+/OZClan/ETPub100/svn/!svn/ver/108/trunk/src/curl-7.26.0/winbuild/Makefile.vc
+END
+MakefileBuild.vc
+K 25
+svn:wc:ra_dav:version-url
+V 81
+/OZClan/ETPub100/svn/!svn/ver/108/trunk/src/curl-7.26.0/winbuild/MakefileBuild.vc
+END
+BUILD.WINDOWS.txt
+K 25
+svn:wc:ra_dav:version-url
+V 82
+/OZClan/ETPub100/svn/!svn/ver/108/trunk/src/curl-7.26.0/winbuild/BUILD.WINDOWS.txt
+END
+gen_resp_file.bat
+K 25
+svn:wc:ra_dav:version-url
+V 82
+/OZClan/ETPub100/svn/!svn/ver/108/trunk/src/curl-7.26.0/winbuild/gen_resp_file.bat
+END

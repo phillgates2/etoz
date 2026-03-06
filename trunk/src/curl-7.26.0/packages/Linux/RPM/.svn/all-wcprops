@@ -1,0 +1,41 @@
+K 25
+svn:wc:ra_dav:version-url
+V 74
+/OZClan/ETPub100/svn/!svn/ver/108/trunk/src/curl-7.26.0/packages/Linux/RPM
+END
+make_curl_rpm
+K 25
+svn:wc:ra_dav:version-url
+V 88
+/OZClan/ETPub100/svn/!svn/ver/108/trunk/src/curl-7.26.0/packages/Linux/RPM/make_curl_rpm
+END
+Makefile.in
+K 25
+svn:wc:ra_dav:version-url
+V 86
+/OZClan/ETPub100/svn/!svn/ver/108/trunk/src/curl-7.26.0/packages/Linux/RPM/Makefile.in
+END
+curl-ssl.spec.in
+K 25
+svn:wc:ra_dav:version-url
+V 91
+/OZClan/ETPub100/svn/!svn/ver/108/trunk/src/curl-7.26.0/packages/Linux/RPM/curl-ssl.spec.in
+END
+curl.spec.in
+K 25
+svn:wc:ra_dav:version-url
+V 87
+/OZClan/ETPub100/svn/!svn/ver/108/trunk/src/curl-7.26.0/packages/Linux/RPM/curl.spec.in
+END
+Makefile.am
+K 25
+svn:wc:ra_dav:version-url
+V 86
+/OZClan/ETPub100/svn/!svn/ver/108/trunk/src/curl-7.26.0/packages/Linux/RPM/Makefile.am
+END
+README
+K 25
+svn:wc:ra_dav:version-url
+V 81
+/OZClan/ETPub100/svn/!svn/ver/108/trunk/src/curl-7.26.0/packages/Linux/RPM/README
+END

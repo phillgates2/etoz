@@ -1,0 +1,185 @@
+K 25
+svn:wc:ra_dav:version-url
+V 55
+/OZClan/ETPub100/svn/!svn/ver/109/trunk/src/curl-7.26.0
+END
+mkinstalldirs
+K 25
+svn:wc:ra_dav:version-url
+V 69
+/OZClan/ETPub100/svn/!svn/ver/108/trunk/src/curl-7.26.0/mkinstalldirs
+END
+vc6curl.dsw
+K 25
+svn:wc:ra_dav:version-url
+V 67
+/OZClan/ETPub100/svn/!svn/ver/108/trunk/src/curl-7.26.0/vc6curl.dsw
+END
+configure
+K 25
+svn:wc:ra_dav:version-url
+V 65
+/OZClan/ETPub100/svn/!svn/ver/108/trunk/src/curl-7.26.0/configure
+END
+Makefile.in
+K 25
+svn:wc:ra_dav:version-url
+V 67
+/OZClan/ETPub100/svn/!svn/ver/108/trunk/src/curl-7.26.0/Makefile.in
+END
+MacOSX-Framework
+K 25
+svn:wc:ra_dav:version-url
+V 72
+/OZClan/ETPub100/svn/!svn/ver/108/trunk/src/curl-7.26.0/MacOSX-Framework
+END
+Makefile.msvc.names
+K 25
+svn:wc:ra_dav:version-url
+V 75
+/OZClan/ETPub100/svn/!svn/ver/108/trunk/src/curl-7.26.0/Makefile.msvc.names
+END
+Android.mk
+K 25
+svn:wc:ra_dav:version-url
+V 66
+/OZClan/ETPub100/svn/!svn/ver/108/trunk/src/curl-7.26.0/Android.mk
+END
+depcomp
+K 25
+svn:wc:ra_dav:version-url
+V 63
+/OZClan/ETPub100/svn/!svn/ver/108/trunk/src/curl-7.26.0/depcomp
+END
+compile
+K 25
+svn:wc:ra_dav:version-url
+V 63
+/OZClan/ETPub100/svn/!svn/ver/108/trunk/src/curl-7.26.0/compile
+END
+config.guess
+K 25
+svn:wc:ra_dav:version-url
+V 68
+/OZClan/ETPub100/svn/!svn/ver/108/trunk/src/curl-7.26.0/config.guess
+END
+config.sub
+K 25
+svn:wc:ra_dav:version-url
+V 66
+/OZClan/ETPub100/svn/!svn/ver/108/trunk/src/curl-7.26.0/config.sub
+END
+ltmain.sh
+K 25
+svn:wc:ra_dav:version-url
+V 65
+/OZClan/ETPub100/svn/!svn/ver/108/trunk/src/curl-7.26.0/ltmain.sh
+END
+README
+K 25
+svn:wc:ra_dav:version-url
+V 62
+/OZClan/ETPub100/svn/!svn/ver/108/trunk/src/curl-7.26.0/README
+END
+maketgz
+K 25
+svn:wc:ra_dav:version-url
+V 63
+/OZClan/ETPub100/svn/!svn/ver/108/trunk/src/curl-7.26.0/maketgz
+END
+curl-style.el
+K 25
+svn:wc:ra_dav:version-url
+V 69
+/OZClan/ETPub100/svn/!svn/ver/108/trunk/src/curl-7.26.0/curl-style.el
+END
+libcurl.pc.in
+K 25
+svn:wc:ra_dav:version-url
+V 69
+/OZClan/ETPub100/svn/!svn/ver/108/trunk/src/curl-7.26.0/libcurl.pc.in
+END
+configure.ac
+K 25
+svn:wc:ra_dav:version-url
+V 68
+/OZClan/ETPub100/svn/!svn/ver/108/trunk/src/curl-7.26.0/configure.ac
+END
+buildconf
+K 25
+svn:wc:ra_dav:version-url
+V 65
+/OZClan/ETPub100/svn/!svn/ver/108/trunk/src/curl-7.26.0/buildconf
+END
+RELEASE-NOTES
+K 25
+svn:wc:ra_dav:version-url
+V 69
+/OZClan/ETPub100/svn/!svn/ver/108/trunk/src/curl-7.26.0/RELEASE-NOTES
+END
+acinclude.m4
+K 25
+svn:wc:ra_dav:version-url
+V 68
+/OZClan/ETPub100/svn/!svn/ver/108/trunk/src/curl-7.26.0/acinclude.m4
+END
+CHANGES
+K 25
+svn:wc:ra_dav:version-url
+V 63
+/OZClan/ETPub100/svn/!svn/ver/108/trunk/src/curl-7.26.0/CHANGES
+END
+COPYING
+K 25
+svn:wc:ra_dav:version-url
+V 63
+/OZClan/ETPub100/svn/!svn/ver/108/trunk/src/curl-7.26.0/COPYING
+END
+sample.emacs
+K 25
+svn:wc:ra_dav:version-url
+V 68
+/OZClan/ETPub100/svn/!svn/ver/108/trunk/src/curl-7.26.0/sample.emacs
+END
+missing
+K 25
+svn:wc:ra_dav:version-url
+V 63
+/OZClan/ETPub100/svn/!svn/ver/108/trunk/src/curl-7.26.0/missing
+END
+Makefile.am
+K 25
+svn:wc:ra_dav:version-url
+V 67
+/OZClan/ETPub100/svn/!svn/ver/108/trunk/src/curl-7.26.0/Makefile.am
+END
+CMakeLists.txt
+K 25
+svn:wc:ra_dav:version-url
+V 70
+/OZClan/ETPub100/svn/!svn/ver/108/trunk/src/curl-7.26.0/CMakeLists.txt
+END
+Makefile
+K 25
+svn:wc:ra_dav:version-url
+V 64
+/OZClan/ETPub100/svn/!svn/ver/108/trunk/src/curl-7.26.0/Makefile
+END
+curl-config.in
+K 25
+svn:wc:ra_dav:version-url
+V 70
+/OZClan/ETPub100/svn/!svn/ver/108/trunk/src/curl-7.26.0/curl-config.in
+END
+aclocal.m4
+K 25
+svn:wc:ra_dav:version-url
+V 66
+/OZClan/ETPub100/svn/!svn/ver/108/trunk/src/curl-7.26.0/aclocal.m4
+END
+install-sh
+K 25
+svn:wc:ra_dav:version-url
+V 66
+/OZClan/ETPub100/svn/!svn/ver/108/trunk/src/curl-7.26.0/install-sh
+END

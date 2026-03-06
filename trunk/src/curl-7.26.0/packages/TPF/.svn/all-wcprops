@@ -1,0 +1,23 @@
+K 25
+svn:wc:ra_dav:version-url
+V 68
+/OZClan/ETPub100/svn/!svn/ver/108/trunk/src/curl-7.26.0/packages/TPF
+END
+maketpf.env_curl
+K 25
+svn:wc:ra_dav:version-url
+V 85
+/OZClan/ETPub100/svn/!svn/ver/108/trunk/src/curl-7.26.0/packages/TPF/maketpf.env_curl
+END
+maketpf.env_curllib
+K 25
+svn:wc:ra_dav:version-url
+V 88
+/OZClan/ETPub100/svn/!svn/ver/108/trunk/src/curl-7.26.0/packages/TPF/maketpf.env_curllib
+END
+curl.mak
+K 25
+svn:wc:ra_dav:version-url
+V 77
+/OZClan/ETPub100/svn/!svn/ver/108/trunk/src/curl-7.26.0/packages/TPF/curl.mak
+END

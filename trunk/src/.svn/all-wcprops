@@ -1,0 +1,89 @@
+K 25
+svn:wc:ra_dav:version-url
+V 43
+/OZClan/ETPub100/svn/!svn/ver/119/trunk/src
+END
+SConscript.game
+K 25
+svn:wc:ra_dav:version-url
+V 59
+/OZClan/ETPub100/svn/!svn/ver/108/trunk/src/SConscript.game
+END
+makebundle.sh
+K 25
+svn:wc:ra_dav:version-url
+V 55
+/OZClan/ETPub100/svn/!svn/ver/1/trunk/src/makebundle.sh
+END
+client_ver.py
+K 25
+svn:wc:ra_dav:version-url
+V 55
+/OZClan/ETPub100/svn/!svn/ver/1/trunk/src/client_ver.py
+END
+SConscript.cgame
+K 25
+svn:wc:ra_dav:version-url
+V 60
+/OZClan/ETPub100/svn/!svn/ver/108/trunk/src/SConscript.cgame
+END
+wolf.sln
+K 25
+svn:wc:ra_dav:version-url
+V 50
+/OZClan/ETPub100/svn/!svn/ver/1/trunk/src/wolf.sln
+END
+SConscript.ui
+K 25
+svn:wc:ra_dav:version-url
+V 55
+/OZClan/ETPub100/svn/!svn/ver/1/trunk/src/SConscript.ui
+END
+wolf.dsw
+K 25
+svn:wc:ra_dav:version-url
+V 50
+/OZClan/ETPub100/svn/!svn/ver/1/trunk/src/wolf.dsw
+END
+cross-scons.sh
+K 25
+svn:wc:ra_dav:version-url
+V 56
+/OZClan/ETPub100/svn/!svn/ver/1/trunk/src/cross-scons.sh
+END
+SConstruct
+K 25
+svn:wc:ra_dav:version-url
+V 54
+/OZClan/ETPub100/svn/!svn/ver/108/trunk/src/SConstruct
+END
+wolf-vs2k3.sln
+K 25
+svn:wc:ra_dav:version-url
+V 56
+/OZClan/ETPub100/svn/!svn/ver/1/trunk/src/wolf-vs2k3.sln
+END
+SConscript.curl
+K 25
+svn:wc:ra_dav:version-url
+V 59
+/OZClan/ETPub100/svn/!svn/ver/108/trunk/src/SConscript.curl
+END
+scons_utils.py
+K 25
+svn:wc:ra_dav:version-url
+V 56
+/OZClan/ETPub100/svn/!svn/ver/1/trunk/src/scons_utils.py
+END
+wolf-vs2k8.sln
+K 25
+svn:wc:ra_dav:version-url
+V 58
+/OZClan/ETPub100/svn/!svn/ver/109/trunk/src/wolf-vs2k8.sln
+END
+etpub-vs2k10.sln
+K 25
+svn:wc:ra_dav:version-url
+V 60
+/OZClan/ETPub100/svn/!svn/ver/109/trunk/src/etpub-vs2k10.sln
+END
